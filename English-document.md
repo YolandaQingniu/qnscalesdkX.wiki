@@ -1,6 +1,6 @@
-#[中文文档](https://github.com/YolandaQingniu/qnscalesdkX)
+# [中文文档](https://github.com/YolandaQingniu/qnscalesdkX)
 
-#Yolanda Android SDK 
+# Yolanda Android SDK 
 
 ## Quick start 
 ### Confusion configuration(proguard-rules)

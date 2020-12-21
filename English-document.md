@@ -21,11 +21,11 @@
    ```
 * Add dependency in **build.gradle** in the root directory of your module
 	```
-	<!--The version number here, 1.1.1 can be specified as any release version-->
-	<!--If you want to always use the latest version, you can replace 1.1.1 master-SNAPSHOT -->
+	<!--The version number here, 1.1.3 can be specified as any release version-->
+	<!--If you want to always use the latest version, you can replace 1.1.3 master-SNAPSHOT -->
 	dependencies {
 	        ...
-	        compile 'com.github.YolandaQingniu:qnscalesdkX:1.1.1'
+	        compile 'com.github.YolandaQingniu:qnscalesdkX:1.1.3'
 	}
 	```
 	

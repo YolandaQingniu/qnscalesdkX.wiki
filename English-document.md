@@ -24,8 +24,7 @@ maven { url 'https://jitpack.io' }
 <!--</span--> 2.5.8 can be specified as any release -->
 <!--</span--> 2.5.8 master-snapshot -->
 dependencies {
-.
-The compile 'com. Making. YolandaQingniu: qnscalesdkX: 2.5.8'
+compile 'com.github.YolandaQingniu:qnscalesdkX:2.5.8'
 }
 ` ` `
 
